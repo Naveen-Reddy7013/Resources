@@ -6,3 +6,7 @@
 
 ## Ideogram 4: Open image model at the forefront of design
 ## https://github.com/ideogram-oss/ideogram4.git
+
+
+## The open-source AI voice studio. Clone, dictate, create.
+## https://github.com/jamiepine/voicebox.git
